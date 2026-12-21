@@ -1,0 +1,26 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+captures/
+*.apk
+*.keystore
+*.jks
+keystore.properties
+
+# 只用于本地构建/诊断，不进仓库
+scripts/
+
+# 崩溃日志测试用独立 App（本地验证用，不随主工程发布）
+crashlab/
+
+# UI 方案稿（本地设计草稿）
+ui-proposals/
+
+# 本地会话数据（附件、缓存等），不属于仓库
+.aicode/
+
+# 上游 fork（alarmedvine/Android-AI-gateway）专用的小时级自动同步/发版工作流，不属于本仓库
+.github/workflows/sync-release.yml
